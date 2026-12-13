@@ -21,6 +21,8 @@ Python & Data Science réalisés sur Google Colab.
 | [TD6](td06_enonce.ipynb) | Logique, flux de contrôle et boucles | :white_check_mark: |
 | [TD7](td07_enonce.ipynb) |Statistiques sur les pirates informatiques| :white_check_mark: |
 | [TD8](td08_enonce.ipynb) |Pandas : agrégation et transformation| :white_check_mark: |
+| [TD10](td10_enonce.ipynb) |Découpage et indexation des DataFrames| :white_check_mark: |
+| [TD11](td11_enonce.ipynb) |Analyse des scores des tests des écoles publiques de New York| :white_check_mark: |
 
 ## Crédits
 
